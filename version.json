@@ -1,9 +1,10 @@
 {
- "code": 6,
- "name": "0.6",
+ "code": 7,
+ "name": "0.7",
  "notes": [
-  "Admins can review notes in the normal screens: choose university, semester, then subject",
-  "One approval shows at every university that teaches the subject",
-  "The shelf shows how many subjects are approved and how many wait"
+  "B.A. and M.A. are open for admins: choose the course, university, year or semester, then subject",
+  "Vardhman Mahaveer Open University, Kota is added",
+  "Admin tools show the drafts course by course",
+  "Search stays inside your course"
  ]
 }
