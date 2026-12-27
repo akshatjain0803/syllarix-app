@@ -1,10 +1,9 @@
 {
- "code": 5,
- "name": "0.5",
+ "code": 6,
+ "name": "0.6",
  "notes": [
-  "Admins can sign in now: paste the link from the email in the app",
-  "Zoom shows its level in percent. Tap it to go back to normal size",
-  "A page handle on the right edge: drag it to move fast through the pages",
-  "Admins can add a PDF from the phone and review it"
+  "Admins can review notes in the normal screens: choose university, semester, then subject",
+  "One approval shows at every university that teaches the subject",
+  "The shelf shows how many subjects are approved and how many wait"
  ]
 }
